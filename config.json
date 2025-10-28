@@ -1,0 +1,16 @@
+{
+    "profile_links": {
+        "GitHub": "https://github.com/your-username-here",
+        "Portfolio": "https://www.your-portfolio.com",
+        "LinkedIn": "https://linkedin.com/in/your-profile"
+    },
+    "target_scores": {
+        "GitHub": 85,
+        "Portfolio": 90,
+        "LinkedIn": 80
+    },
+    "simulation_range": {
+        "min": 50,
+        "max": 100
+    }
+}
